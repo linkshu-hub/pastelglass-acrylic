@@ -1,0 +1,54 @@
+{
+  "item": {
+    "id": "astrobox-pastelglass-acrylic",
+    "restype": "res_pack",
+    "name": "光感亚克力",
+    "description": "光感亚克力资源包\n小米手环9ro到11全部适配\n依旧免费好用\n下载问题不要找我！！！",
+    "preview": [
+      "media/预览_手环10.webp",
+      "media/预览_手环11.webp"
+    ],
+    "icon": "media/图标_上传用.png",
+    "cover": "media/封面_图标包.jpg",
+    "author": [
+      {
+        "name": "linkshu",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/pastelglass-band11.crpack",
+      "versionCode": 1
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/pastelglass-band11.crpack",
+      "versionCode": 1
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/pastelglass-band11.crpack",
+      "versionCode": 1
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/pastelglass-band11.crpack",
+      "versionCode": 1
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/pastelglass-band11.crpack",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/pastelglass-band11.crpack",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
