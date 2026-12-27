@@ -50,5 +50,18 @@
       "versionCode": 1
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "required": [
+        {
+          "type": "resource",
+          "id": "canopus_manager"
+        },
+        {
+          "type": "resource",
+          "id": "corona"
+        }
+      ]
+    }
+  }
 }
